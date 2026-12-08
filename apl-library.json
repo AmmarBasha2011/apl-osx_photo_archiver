@@ -1,0 +1,20 @@
+{
+  "name": "osx_photo_archiver",
+  "package": "osx-photo-archiver",
+  "version": "1.0.0",
+  "title": "مكتبة osx_photo_archiver للغة APL",
+  "description": "مكتبة osx_photo_archiver للغة APL. كلمات عربية للغة APL تلف حزمة osx_photo_archiver.",
+  "entry": "osx_photo_archiver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "osx-photo-archiver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "osx_photo_archiver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-osx_photo_archiver"
+}
