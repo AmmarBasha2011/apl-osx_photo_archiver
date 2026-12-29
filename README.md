@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة osx_photo_archiver للغة APL
 
 مكتبة osx_photo_archiver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `osx_photo_archiver`.
